@@ -118,3 +118,15 @@ mpiexec -n 8 python train.py --problem cifar10 --image_size 32 --n_level 3 --dep
 ```
 mpiexec -n 8 python train.py --problem imagenet --image_size 32 --n_level 3 --depth 48 --flow_permutation 2 --flow_coupling 0 --seed 0 --learntop --lr 0.001 --n_bits_x 5 --ycond --weight_y=0.01
 ```
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：openai/glow（已归档，末次提交 2019-01）
+- 许可：MIT（归外，可按许可对外服务）
+- 保存价值：生成式流模型（Normalizing Flow）奠基实现之一，可逆 1x1 卷积与多尺度耦合架构是可逆生成模型的工程范本。
+- 利用方案：架构深读成文；可逆生成与概率校准思路供语义基座研究参考，归外候选不进近期服务化排期。
+- 保存定位：架构深读素材；按「已定格上游」口径研究
